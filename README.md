@@ -10,4 +10,4 @@ Optical bilirubin sensing prototype (Arduino, AS7341)
 Analog audio amplifier design
 
 Tools: Arduino, ESP32, Verilog HDL, LTSpice,KiCad
-LinkedIn: [your link]
+LinkedIn: [Raka Visva Veda](https://www.linkedin.com/in/raka-visva-veda)
